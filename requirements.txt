@@ -1,0 +1,9 @@
+streamlit
+openai-whisper
+librosa
+numpy
+joblib
+scikit-learn
+xgboost
+soundfile
+sounddevice
